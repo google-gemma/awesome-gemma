@@ -163,6 +163,7 @@
 - [Live Translator](https://github.com/umutcetinkaya/live-translator) - macOS menu bar app that shows live translated subtitles for any system audio, using TranslateGemma on-device through Apple MLX.
 - [Retriever](https://github.com/dhruv2295/Retriever) - Open-source Android and iOS app that searches photos, screenshots, documents and video moments on the device, using EmbeddingGemma 2 through LiteRT-LM.
 - [Purr](https://github.com/iamarunbrahma/purr) - Open-source macOS app for dictation and meeting notes. Gemma 4 E2B runs locally through llama.cpp to summarize meetings and to rewrite selected text from a spoken instruction.
+- [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM) - Open-source iPhone and Android app that runs Gemma 4 E2B and E4B on the device, as GGUF through llama.cpp or through LiteRT-LM on Android, for offline chat.
 
 ## Gemma 4 Good Challenge
 
