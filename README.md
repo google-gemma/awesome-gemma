@@ -203,6 +203,7 @@
 - [Artificial Analysis](https://artificialanalysis.ai/models/gemma-4-31b) — Intelligence, Performance & Price Analysis.
 - [ChessBench](https://x.com/googlegemma/status/2054283302090277123) — Chess LLM Benchmark Leaderboard.
 - [TERMS-Bench](https://x.com/ericavaneee/status/2055868536099381638) — A benchmark for LLM negotiation agents based on economic negotiation.
+- [CellGemma Chemistry Bench](https://github.com/dsugurtuna/cellgemma-chemistry-bench) - Matched-molecular-pair, name-blinding, and decoy-ranked wet-lab evaluation of CellGemma across 29 small-molecule conditions in A549.
 
 ## Footnotes
 
