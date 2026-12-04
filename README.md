@@ -153,7 +153,7 @@
 - [Gemma 4 and MTP as a Marathon Engine](https://dev.to/gde/the-local-model-that-doesnt-sleep-gemma-4-mtp-as-a-marathon-engine-4c9) — Benchmarks speculative decoding across increasing context lengths.
 - [Cactus Hybrid](https://github.com/cactus-compute/cactus-hybrid) — Post-trained Gemma 4 models to recognize when they are wrong, run on any framework.
 - [Damage Scout](https://x.com/cerebras/status/2075671402091606416) — Damage Scout samples frames from a rental car walkaround, sends them to Gemma 4, gets back structured findings and box coordinates, then renders an annotated damage report in under 6 seconds.
-- - [PROJECT C.U.R.E.](https://github.com/isaacrishi/PROJECT-C.U.R.E-) – Open-source, local-first cross-platform oncology research workstation integrating `google/cellgemma-e4b` for offline inference (Apple Silicon MPS, CUDA, CPU) alongside 3D TME simulation, DeepZoom WSI pathology, and single-cell analysis.
+- [PROJECT C.U.R.E.](https://github.com/isaacrishi/PROJECT-C.U.R.E-) – Open-source, local-first cross-platform oncology research workstation integrating `google/cellgemma-e4b` for offline inference (Apple Silicon MPS, CUDA, CPU) alongside 3D TME simulation, DeepZoom WSI pathology, and single-cell analysis.
 - [MedGemma Impact Challenge](https://www.kaggle.com/competitions/med-gemma-impact-challenge/hackathon-winners) — The winners of the MedGemma hackathon to build human-centered AI applications with MedGemma.
 - [Gemma-Translator](https://github.com/google-gemma/gemma-translator) — A fully offline device powered by Gemma 4 E2B built with Google Antigravity.
 - [Real-Time Voice AI with Gemma 4](https://huggingface.co/blog/cerebras-gemma4-voice-ai) — Open-source cascaded voice stack using Gemma 4 for low-latency reasoning.
