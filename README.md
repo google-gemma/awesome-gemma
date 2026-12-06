@@ -92,6 +92,7 @@
 - [Docker](https://hub.docker.com/r/ai/gemma4) — Run Gemma 4 in Docker.
 - [Apple Core AI](https://huggingface.co/collections/mlboydaisuke/gemma-4-for-apple-core-ai-6a9b24ba16891680acaaba21) — Community Gemma 4 bundles (E2B, E4B, 12B, 31B) for Apple's on-device Core AI framework, each with recipe and measured speed.
 - [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) - Swift and Metal runtime for Gemma 4 26B-A4B on Apple Silicon, streaming experts from SSD to support Macs with 8 GB of RAM.
+- [EmbeddingGemma 2 for Core ML](https://github.com/Delavalom/embeddinggemma-coreml) — Unofficial Core ML conversion of EmbeddingGemma 2 (text and image) for the Apple Neural Engine on iPhone and Mac, with a Swift package, parity checks against the original model and speed measured on an iPhone.
 
 
 ### Hosted
