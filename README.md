@@ -166,6 +166,7 @@
 - [Live Translator](https://github.com/umutcetinkaya/live-translator) - macOS menu bar app that shows live translated subtitles for any system audio, using TranslateGemma on-device through Apple MLX.
 - [Retriever](https://github.com/dhruv2295/Retriever) - Open-source Android and iOS app that searches photos, screenshots, documents and video moments on the device, using EmbeddingGemma 2 through LiteRT-LM.
 - [Purr](https://github.com/iamarunbrahma/purr) - Open-source macOS app for dictation and meeting notes. Gemma 4 E2B runs locally through llama.cpp to summarize meetings and to rewrite selected text from a spoken instruction.
+- [CraveLens](https://github.com/NishithP2004/CraveLens) — Chrome extension that turns food seen in videos or images into a ready-to-order Swiggy cart, with Gemma 4 E2B/E4B running the agent's tool calls on-device through LiteRT-LM on WebGPU.
 
 ## Gemma 4 Good Challenge
 
