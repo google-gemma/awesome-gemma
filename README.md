@@ -72,6 +72,7 @@
 - [Gemma-APS](https://huggingface.co/collections/google/gemma-aps-release) — Abstractive proposition segmentation for decomposing text into meaningful claims.
 - [Cell2Sentence-Scale](https://huggingface.co/vandijklab/C2S-Scale-Gemma-2-27B) — A Gemma 2 27B model fine-tuned for single-cell biology.
 - [DolphinGemma](https://deepmind.google/models/gemma/dolphingemma/) — Uses dolphin audio to help scientists study how dolphins communicate.
+- [CellGemma](https://huggingface.co/google/cellgemma-e4b) - Gemma 4 E4B fine-tuned to predict how cells' gene expression responds to drugs, CRISPR perturbations, and cytokines.
 
 ## Inference
 
