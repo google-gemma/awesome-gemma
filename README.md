@@ -72,6 +72,7 @@
 - [Gemma-APS](https://huggingface.co/collections/google/gemma-aps-release) — Abstractive proposition segmentation for decomposing text into meaningful claims.
 - [Cell2Sentence-Scale](https://huggingface.co/vandijklab/C2S-Scale-Gemma-2-27B) — A Gemma 2 27B model fine-tuned for single-cell biology.
 - [DolphinGemma](https://deepmind.google/models/gemma/dolphingemma/) — Uses dolphin audio to help scientists study how dolphins communicate.
+- [CellGemma](https://huggingface.co/google/cellgemma-e4b) - Gemma 4 E4B fine-tuned to predict how cells' gene expression responds to drugs, CRISPR perturbations, and cytokines.
 
 ## Inference
 
@@ -110,6 +111,7 @@
 - [BaseTen](https://www.baseten.co/library/publisher/gemma/) — Run and deploy Gemma 4 on the BaseTen platform.
 - [Runpod](https://docs.runpod.io/tutorials/serverless/run-gemma-7b) — Experiment, train, fine-tune, and deploy Gemma.
 - [Cloudflare](https://developers.cloudflare.com/workers-ai/models/gemma-4-26b-a4b-it/)  — Run Gemma 4 on the Workers AI LLM Playground.
+- [Morse](https://trymorse.ai/inference/models/google/gemma-4-31b-it?src=gh-awesome-gemma) — OpenAI-compatible API serving Gemma 3 (4B, 12B, 27B) and Gemma 4 (26B A4B, 31B), pay as you go.
 
 ## Fine-Tune
 
@@ -160,6 +162,10 @@
 - [WisprGemma](https://github.com/Arindam200/WisprGemma) - Web app and Chrome extension for multilingual voice dictation using Gemma 4 E2B locally with WebGPU.
 - [HNTurboVec](https://github.com/davidmonterocrespo24/HNTurboVec) - Search all 49.3M Hacker News items in a 5.34 GB file on a laptop CPU, with EmbeddingGemma 2 vectors stored as 256-bit codes and reranked on the CPU.
 - [LokalBot](https://github.com/stevyhacker/LokalBot) — Open-source macOS app for on-device meeting notes and work recall; Gemma 4 E2B powers inline autocomplete in any app and EmbeddingGemma 2 powers semantic search, both running locally through llama.cpp.
+- [Facet](https://github.com/division-labs/facet) - A deterministic, spec-driven life-cycle coding pipeline for local Gemma 4 models on macOS, powered by VS Code chat, Ollama, and Copilot hooks.
+- [Live Translator](https://github.com/umutcetinkaya/live-translator) - macOS menu bar app that shows live translated subtitles for any system audio, using TranslateGemma on-device through Apple MLX.
+- [Retriever](https://github.com/dhruv2295/Retriever) - Open-source Android and iOS app that searches photos, screenshots, documents and video moments on the device, using EmbeddingGemma 2 through LiteRT-LM.
+- [Purr](https://github.com/iamarunbrahma/purr) - Open-source macOS app for dictation and meeting notes. Gemma 4 E2B runs locally through llama.cpp to summarize meetings and to rewrite selected text from a spoken instruction.
 - [CraveLens](https://github.com/NishithP2004/CraveLens) — Chrome extension that turns food seen in videos or images into a ready-to-order Swiggy cart, with Gemma 4 E2B/E4B running the agent's tool calls on-device through LiteRT-LM on WebGPU.
 
 ## Gemma 4 Good Challenge
