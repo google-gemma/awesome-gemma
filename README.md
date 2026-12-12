@@ -112,6 +112,7 @@
 - [Runpod](https://docs.runpod.io/tutorials/serverless/run-gemma-7b) — Experiment, train, fine-tune, and deploy Gemma.
 - [Cloudflare](https://developers.cloudflare.com/workers-ai/models/gemma-4-26b-a4b-it/)  — Run Gemma 4 on the Workers AI LLM Playground.
 - [Morse](https://trymorse.ai/inference/models/google/gemma-4-31b-it?src=gh-awesome-gemma) — OpenAI-compatible API serving Gemma 3 (4B, 12B, 27B) and Gemma 4 (26B A4B, 31B), pay as you go.
+- [Atlara](https://atlara.ai/models) — Local-first, OpenAI-compatible API serving Gemma 4 26B (`gemma4:26b`); the Atlara desktop app also runs smaller Gemma 4 models on your own computer.
 
 ## Fine-Tune
 
