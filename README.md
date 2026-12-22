@@ -167,6 +167,8 @@
 - [Retriever](https://github.com/dhruv2295/Retriever) - Open-source Android and iOS app that searches photos, screenshots, documents and video moments on the device, using EmbeddingGemma 2 through LiteRT-LM.
 - [Purr](https://github.com/iamarunbrahma/purr) - Open-source macOS app for dictation and meeting notes. Gemma 4 E2B runs locally through llama.cpp to summarize meetings and to rewrite selected text from a spoken instruction.
 
+- [Cue by Sophon](https://heycue.io/) - Desktop voice dictation and consent-first meeting notes workspace for macOS and Windows using Gemma 4 on-device for local text polish (featured in [Google DeepMind Gemmaverse](https://deepmind.google/models/gemma/gemmaverse/cue-ai/)).
+
 ## Gemma 4 Good Challenge
 
 [Amazing projects](https://www.kaggle.com/competitions/gemma-4-good-hackathon) that harness the power of Gemma 4 to drive positive change and global impact.
