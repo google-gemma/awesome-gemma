@@ -166,6 +166,7 @@
 - [Live Translator](https://github.com/umutcetinkaya/live-translator) - macOS menu bar app that shows live translated subtitles for any system audio, using TranslateGemma on-device through Apple MLX.
 - [Retriever](https://github.com/dhruv2295/Retriever) - Open-source Android and iOS app that searches photos, screenshots, documents and video moments on the device, using EmbeddingGemma 2 through LiteRT-LM.
 - [Purr](https://github.com/iamarunbrahma/purr) - Open-source macOS app for dictation and meeting notes. Gemma 4 E2B runs locally through llama.cpp to summarize meetings and to rewrite selected text from a spoken instruction.
+- [Deskmage](https://github.com/SiluPanda/deskmage) - Open-source agent that uses desktop apps on macOS, Linux and Windows from a written request. A 48 MB adapter teaches Gemma 4 E2B to read a window's controls as text and choose the next steps, locally through llama.cpp.
 
 ## Gemma 4 Good Challenge
 
